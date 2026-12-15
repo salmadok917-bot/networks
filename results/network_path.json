@@ -1,0 +1,72 @@
+{
+    "destination": "github.com",
+    "total_hops": 6,
+    "hops": [
+        {
+            "hop_number": 1,
+            "ip": "172.20.10.1",
+            "latency_ms": 2.0,
+            "location": null
+        },
+        {
+            "hop_number": 8,
+            "ip": "169.159.193.169",
+            "latency_ms": 53.33,
+            "location": {
+                "ip": "169.159.193.169",
+                "country": "South Africa",
+                "city": "Cape Town",
+                "latitude": -33.9258419,
+                "longitude": 18.4232205
+            }
+        },
+        {
+            "hop_number": 9,
+            "ip": "171.75.9.71",
+            "latency_ms": 85.0,
+            "location": {
+                "ip": "171.75.9.71",
+                "country": "Italy",
+                "city": "Rome",
+                "latitude": 41.8919326,
+                "longitude": 12.5113342
+            }
+        },
+        {
+            "hop_number": 10,
+            "ip": "4.68.68.90",
+            "latency_ms": 119.67,
+            "location": {
+                "ip": "4.68.68.90",
+                "country": "Italy",
+                "city": "Rome",
+                "latitude": 41.8919326,
+                "longitude": 12.5113342
+            }
+        },
+        {
+            "hop_number": 11,
+            "ip": "89.149.132.106",
+            "latency_ms": 100.0,
+            "location": {
+                "ip": "89.149.132.106",
+                "country": "Germany",
+                "city": "Frankfurt am Main",
+                "latitude": 50.1155207,
+                "longitude": 8.6841662
+            }
+        },
+        {
+            "hop_number": 12,
+            "ip": "87.119.95.178",
+            "latency_ms": 105.67,
+            "location": {
+                "ip": "87.119.95.178",
+                "country": "Germany",
+                "city": "Hahnstatten",
+                "latitude": 50.3049295,
+                "longitude": 8.0666688
+            }
+        }
+    ]
+}
